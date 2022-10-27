@@ -1,7 +1,7 @@
 ```
 Author: ferfolmer
-Branch: example-task
-Commit: 1b4e2dad27db9a2c3e91d65f7acf3c219f75dc20
+Branch: homework-3
+Commit: a2789d20f6a13a3de09fd1d69362265b9390dd2a
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
